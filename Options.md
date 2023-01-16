@@ -13,7 +13,7 @@ packageManager="pacman"
 Defines whether to use the native package manager or only the cross-platform ones (like flatpaks, appimages, snaps);
 
 ```bash
-nativePKGUpdate="enable"
+nativePKGUpdate="enabled"
 ```
 
 ## Flatpak updates
